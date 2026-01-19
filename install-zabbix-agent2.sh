@@ -20,7 +20,7 @@ rpm -iUvh https://repo.zabbix.com/zabbix/7.2/release/rhel/7/noarch/zabbix-releas
 echo "=== Clean và cài đặt zabbix-agent2 ==="
 yum clean all
 yum install -y zabbix-agent2
-yum install -y zabbix-agent2-plugin-postgresql
+yum install -y zabbix-agent2-plugin-mongodb zabbix-agent2-plugin-mssql zabbix-agent2-plugin-postgresql
 
 echo "=== Start zabbix-agent2 ==="
 systemctl restart zabbix-agent2
